@@ -53,8 +53,8 @@
         
         <!-- Store the original tables (hidden) -->
         <div class="hidden">
-            {{ csv1|safe }}
-            {{ csv2|safe }}
+            {{ csv1 }}
+            {{ csv2 }}
         </div>
 
         <!-- React Component Script -->
@@ -71,8 +71,8 @@
                 const root = ReactDOM.createRoot(feedComparisonRoot);
                 root.render(
                     <LinkedReactableTables 
-                        data1={`{{ csv1|safe }}`}
-                        data2={`{{ csv2|safe }}`}
+                        data1={`{{ csv1 }}`}
+                        data2={`{{ csv2 }}`}
                         title1={`Feed 1 ({{ total_rows1 }} rows)`}
                         title2={`Feed 2 ({{ total_rows2 }} rows)`}
                     />
